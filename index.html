@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Lights Display</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- Celebration Bubbles Container -->
+        <div id="bubbles-container"></div>
+        
+        <!-- Main Content -->
+        <div class="content-wrapper">
+            <div class="header">
+                <h1 class="title">🎄 Christmas Lights 🎄</h1>
+                <p class="subtitle">A mesmerizing light display for the holidays</p>
+            </div>
+
+            <!-- Light Display -->
+            <div class="display-container">
+                <div id="lights-display" class="lights-display"></div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls-container">
+                <div class="control-header">
+                    <button id="toggle-btn" class="toggle-button">
+                        <svg id="play-icon" class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                        <svg id="pause-icon" class="icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="6" y="4" width="4" height="16"></rect>
+                            <rect x="14" y="4" width="4" height="16"></rect>
+                        </svg>
+                        <span id="toggle-text">Start Display</span>
+                    </button>
+                </div>
+
+                <!-- Animation Speed Control -->
+                <div class="control-group">
+                    <label class="control-label">
+                        Animation Speed: <span id="interval-value">500</span>ms
+                    </label>
+                    <input type="range" id="interval-slider" min="100" max="2000" step="100" value="500" class="slider">
+                    <div class="slider-labels">
+                        <span>Fast</span>
+                        <span>Slow</span>
+                    </div>
+                </div>
+
+                <!-- Advanced Settings -->
+                <div class="advanced-settings">
+                    <h3 class="settings-title">
+                        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M12 1v6m0 6v6m-9-9h6m6 0h6"></path>
+                        </svg>
+                        Advanced Settings
+                    </h3>
+
+                    <!-- Color Selection -->
+                    <div class="control-group">
+                        <h4 class="control-subtitle">Light Colors</h4>
+                        <div id="color-pickers" class="color-pickers"></div>
+                    </div>
+
+                    <!-- Intensity Controls -->
+                    <div class="intensity-controls">
+                        <div class="control-group">
+                            <label class="control-label">
+                                Normal Intensity: <span id="normal-intensity-value">30</span>%
+                            </label>
+                            <input type="range" id="normal-intensity" min="0" max="100" step="10" value="30" class="slider">
+                        </div>
+
+                        <div class="control-group">
+                            <label class="control-label">
+                                Bright Intensity: <span id="bright-intensity-value">100</span>%
+                            </label>
+                            <input type="range" id="bright-intensity" min="0" max="100" step="10" value="100" class="slider">
+                        </div>
+                    </div>
+
+                    <!-- Circle Size -->
+                    <div class="control-group">
+                        <label class="control-label">
+                            Circle Size: <span id="circle-size-value">60</span>px
+                        </label>
+                        <input type="range" id="circle-size" min="30" max="120" step="10" value="60" class="slider">
+                    </div>
+
+                    <!-- Number of Rows -->
+                    <div class="control-group">
+                        <label class="control-label">
+                            Number of Rows: <span id="rows-value">1</span>
+                        </label>
+                        <input type="range" id="rows-slider" min="1" max="7" step="1" value="1" class="slider">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>Created with ❤️ for the holiday season</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
